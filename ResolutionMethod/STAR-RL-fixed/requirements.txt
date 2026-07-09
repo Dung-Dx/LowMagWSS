@@ -1,0 +1,28 @@
+# =============================================================================
+# STAR-RL — Pinned dependencies for PyTorch 2.1.2 + CUDA 12.1 wheels
+# (CUDA 12.1 wheels chạy được trên driver CUDA 12.2 nhờ backward compatibility)
+# Cài torch riêng bằng pip --index-url, các package khác cài bằng requirements này.
+# =============================================================================
+
+# --- numerics ---
+numpy==1.26.4
+scipy==1.11.4
+
+# --- imaging ---
+opencv-python==4.9.0.80
+Pillow==10.2.0
+scikit-image==0.21.0
+
+# --- logging / training ---
+tensorboardX==2.6.2.2
+tensorboard==2.15.2
+tqdm==4.66.2
+
+# --- metrics for SR ---
+piq==0.8.0
+
+# --- I/O utils ---
+natsort==8.4.0
+lmdb==1.4.1            # imported (top-level) by data_loader_*.py kể cả đường non-LMDB
+
+# torchvision đi kèm torch khi cài bằng index-url cu121, không pin ở đây

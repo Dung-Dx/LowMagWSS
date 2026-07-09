@@ -1,0 +1,133 @@
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ============================================================
+# Virtual environments / local environments
+# ============================================================
+.venv/
+venv/
+env/
+ENV/
+conda-meta/
+.python-version
+
+# ============================================================
+# OS / editor files
+# ============================================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# ============================================================
+# Jupyter / notebooks
+# ============================================================
+.ipynb_checkpoints/
+
+# ============================================================
+# Logs and monitoring
+# ============================================================
+logs/
+**/logs/
+*.log
+*.out
+*.err
+events.out.tfevents.*
+runs/
+wandb/
+tensorboard/
+
+# ============================================================
+# Datasets and generated dataset variants
+# Keep source code under dataset/*.py, but ignore data folders.
+# ============================================================
+Raw/
+Resolution/
+SegMethod/WSSS-Tissue/datasets/
+SegMethod/WSSS-Tissue/**/datasets/
+dataset/Raw/
+dataset/Resolution/
+dataset/comparison_results/
+
+# Generated pseudo masks
+train_PM/
+**/train_PM/
+PM_bn7/
+PM_b5_2/
+PM_b4_5/
+
+# ============================================================
+# Model weights, checkpoints, and large binary artifacts
+# ============================================================
+checkpoints/
+checkpoints_*/
+**/checkpoints/
+**/checkpoints_*/
+init_weights/
+*.pth
+*.pt
+*.ckpt
+*.params
+*.pth.tar
+*.pkl
+*.pickle
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.onnx
+*.pb
+*.tflite
+
+# ============================================================
+# STAR-RL generated files
+# ============================================================
+ResolutionMethod/STAR-RL-fixed/PW/logs/
+ResolutionMethod/STAR-RL-fixed/PW/outputs/*
+ResolutionMethod/STAR-RL-fixed/spM_tpW/logs/
+ResolutionMethod/STAR-RL-fixed/spM_tpW/outputs/*
+ResolutionMethod/STAR-RL-fixed/spM_tpW/**/results/
+ResolutionMethod/STAR-RL-fixed/**/model/
+ResolutionMethod/STAR-RL-fixed/**/models/
+
+# Keep empty placeholder files if used
+!**/.gitkeep
+
+# ============================================================
+# Visualization / evaluation outputs
+# ============================================================
+visualize_out/
+visualize_out_v2/
+SegMethod/WSSS-Tissue/visualize_out/
+SegMethod/WSSS-Tissue/visualize_out_v2/
+comparison_results/
+*.csv
+*.xlsx
+
+# ============================================================
+# Temporary archives and compressed data
+# ============================================================
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# ============================================================
+# Nested Git metadata from copied upstream repositories
+# ============================================================
+**/.git/
