@@ -289,12 +289,17 @@ Please cite the original methods if you use those components.
 If you find this repository useful, please cite:
 
 ```bibtex
-@inproceedings{do2026lowmagwss,
-  title     = {Toward Efficient Weakly Supervised Semantic Segmentation Using Only Low-Magnification Histopathological Images},
-  author    = {Do, Dung Minh and Huynh, Nhat-Thanh and Huynh Minh, Duc and Bui, Doanh C. and Nguyen, Khang},
-  booktitle = {Proceedings of the International Conference on Multimedia Analysis and Pattern Recognition (MAPR)},
-  year      = {2026}
-}
+@INPROCEEDINGS{11685691,
+  author={Do, Dung Minh and Huynh, Nhat-Thanh and Huynh, Duc Minh and Bui, Doanh C. and Nguyen, Khang},
+  booktitle={2026 International Conference on Multimedia Analysis and Pattern Recognition (MAPR)}, 
+  title={Toward Efficient Weakly Supervised Semantic Segmentation Using Only Low-Magnification Histopathological Images}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={334-339},
+  keywords={Biological tissues;Stars;Interpolation;Pathology;Labeling;Superresolution;Degradation;Strontium;Semantic segmentation;Location awareness;Weakly supervised segmentation;histopathology images;super-resolution;low-resolution storage},
+  doi={10.1109/MAPR72750.2026.11685691}}
+
 ```
 
 Also cite the upstream methods:
